@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Storage App</string>
+
+    <string name="hint_url">Введите URL картинки</string>
+    <string name="default_url">https://picsum.photos/512</string>
+
+    <string name="btn_save_image">Скачать и сохранить во внутр. память</string>
+    <string name="btn_read_image">Прочитать картинку из внутр. памяти</string>
+
+    <string name="hint_text">Текст для записи в файл</string>
+    <string name="btn_save_text">Сохранить текст в файл</string>
+    <string name="btn_read_text">Прочитать текст из файла</string>
+
+    <string name="toast_need_url">Введите ссылку</string>
+    <string name="toast_saved">Файл успешно сохранён!</string>
+    <string name="toast_read_ok">Файл успешно прочитан!</string>
+    <string name="toast_no_file">Файл ещё не сохранён!</string>
+    <string name="toast_error">Ошибка: %1$s</string>
+</resources>

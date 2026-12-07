@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.StorageApp" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
